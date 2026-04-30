@@ -1,0 +1,7 @@
+psycopg2-binary
+pymongo
+cassandra-driver
+pyasyncore
+neo4j
+faker
+python-dotenv

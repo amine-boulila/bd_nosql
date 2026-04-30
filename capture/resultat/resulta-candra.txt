@@ -1,0 +1,21 @@
+python cassandra\sample_queries.py
+1. Orders by user 5
+{'user_id': 5, 'order_created_at': datetime.datetime(2026, 4, 26, 18, 35, 0, 706000), 'order_id': 2, 'items_json': '[{"product_id": 42, "product_name": "Everyday Smart Lamp", "quantity": 2, "unit_price": 236.25, "subtotal": 472.5}, {"product_id": 5, "product_name": "Premium Camping Mug", "quantity": 3, "unit_price": 21.85, "subtotal": 65.55}, {"product_id": 31, "product_name": "Compact Coffee Beans", "quantity": 3, "unit_price": 22.85, "subtotal": 68.55}]', 'order_status': 'cancelled', 'payment_status': 'refunded', 'shipping_city': 'Dakar', 'shipping_country': 'Senegal', 'total_amount': Decimal('606.6')}
+
+2. Product views by user 5
+{'user_id': 5, 'viewed_at': datetime.datetime(2026, 4, 24, 15, 34, 0, 706000), 'product_id': 16, 'category_id': 8, 'category_name': 'Art & Collectibles', 'product_name': 'Handmade Vintage Postcard'}
+{'user_id': 5, 'viewed_at': datetime.datetime(2026, 4, 20, 14, 30, 0, 706000), 'product_id': 20, 'category_id': 4, 'category_name': 'Home Decor', 'product_name': 'Modern Wall Mirror'}
+{'user_id': 5, 'viewed_at': datetime.datetime(2026, 4, 10, 23, 6, 0, 706000), 'product_id': 23, 'category_id': 7, 'category_name': 'Grocery', 'product_name': 'Handmade Dried Fruit Box'}
+{'user_id': 5, 'viewed_at': datetime.datetime(2026, 4, 7, 7, 30, 0, 706000), 'product_id': 34, 'category_id': 2, 'category_name': 'Electronics', 'product_name': 'Classic Wireless Earbuds'}
+{'user_id': 5, 'viewed_at': datetime.datetime(2026, 4, 7, 3, 15, 0, 706000), 'product_id': 49, 'category_id': 1, 'category_name': 'Fashion', 'product_name': 'Compact Trousers'}
+
+3. Reviews for product 23
+{'product_id': 23, 'created_at': datetime.datetime(2026, 4, 7, 7, 30, 0, 706000), 'user_id': 2, 'comment': 'Excellent quality and exactly as described.', 'rating': 5, 'user_name': 'Jennifer Miles'}
+{'product_id': 23, 'created_at': datetime.datetime(2026, 3, 9, 9, 39, 0, 706000), 'user_id': 1, 'comment': 'Very happy with this purchase.', 'rating': 5, 'user_name': 'Danielle Johnson'}
+
+4. Top viewed products in category 5
+{'category_id': 5, 'views_count': 7, 'product_id': 21, 'category_name': 'Sports', 'price': Decimal('44.84'), 'product_name': 'Modern Fitness Gloves', 'seller_id': 16}
+{'category_id': 5, 'views_count': 7, 'product_id': 29, 'category_name': 'Sports', 'price': Decimal('145.68'), 'product_name': 'Everyday Fitness Gloves', 'seller_id': 19}
+{'category_id': 5, 'views_count': 6, 'product_id': 5, 'category_name': 'Sports', 'price': Decimal('21.85'), 'product_name': 'Premium Camping Mug', 'seller_id': 6}
+{'category_id': 5, 'views_count': 5, 'product_id': 37, 'category_name': 'Sports', 'price': Decimal('114.45'), 'product_name': 'Bold Water Bottle', 'seller_id': 5}
+{'category_id': 5, 'views_count': 4, 'product_id': 13, 'category_name': 'Sports', 'price': Decimal('146.12'), 'product_name': 'Premium Yoga Mat', 'seller_id': 6}

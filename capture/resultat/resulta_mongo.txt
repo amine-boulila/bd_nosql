@@ -1,0 +1,181 @@
+python mongodb\sample_queries.py
+1. One product document with embedded reviews
+{
+  "_id": 9,
+  "seller_id": 19,
+  "name": "Compact Handbag",
+  "description": "Fish sense kind spring throughout interview trade knowledge city technology late seem style everyone sing machine dream key require doctor from throw ball character.",
+  "category": {
+    "id": 1,
+    "name": "Fashion"
+  },
+  "price": 70.27,
+  "stock": 19,
+  "attributes": {
+    "size": "XL",
+    "brand": "Urban Leaf",
+    "color": "red",
+    "material": "cotton",
+    "condition": "new"
+  },
+  "created_at": {
+    "$date": "2026-03-23T19:50:00.706Z"
+  },
+  "view_count": 8,
+  "reviews": []
+}
+
+2. Orders for one existing buyer with embedded items
+[
+  {
+    "_id": 13,
+    "user_id": 7,
+    "order_status": "delivered",
+    "created_at": {
+      "$date": "2026-04-27T00:41:00.706Z"
+    },
+    "shipping_address": {
+      "address": "473 Kyle Valleys Suite 359",
+      "city": "Lagos",
+      "country": "Nigeria"
+    },
+    "total_amount": 507.02,
+    "items": [
+      {
+        "product_id": 31,
+        "product_name": "Compact Coffee Beans",
+        "quantity": 3,
+        "unit_price": 22.85,
+        "subtotal": 68.55
+      },
+      {
+        "product_id": 44,
+        "product_name": "Handmade Desk Organizer",
+        "quantity": 1,
+        "unit_price": 44.59,
+        "subtotal": 44.59
+      },
+      {
+        "product_id": 8,
+        "product_name": "Modern Beaded Bracelet",
+        "quantity": 2,
+        "unit_price": 196.94,
+        "subtotal": 393.88
+      }
+    ],
+    "payment": {
+      "payment_method": "mobile money",
+      "payment_status": "paid",
+      "transaction_reference": "TXN-0013-7043",
+      "amount": 507.02,
+      "paid_at": {
+        "$date": "2026-04-27T11:41:00.706Z"
+      }
+    }
+  },
+  {
+    "_id": 15,
+    "user_id": 7,
+    "order_status": "processing",
+    "created_at": {
+      "$date": "2026-04-20T01:06:00.706Z"
+    },
+    "shipping_address": {
+      "address": "758 Jennifer Path",
+      "city": "Lagos",
+      "country": "Nigeria"
+    },
+    "total_amount": 533.2,
+    "items": [
+      {
+        "product_id": 16,
+        "product_name": "Handmade Vintage Postcard",
+        "quantity": 3,
+        "unit_price": 166.38,
+        "subtotal": 499.14
+      },
+      {
+        "product_id": 7,
+        "product_name": "Modern Honey Jar",
+        "quantity": 2,
+        "unit_price": 17.03,
+        "subtotal": 34.06
+      }
+    ],
+    "payment": {
+      "payment_method": "card",
+      "payment_status": "paid",
+      "transaction_reference": "TXN-0015-1672",
+      "amount": 533.2,
+      "paid_at": {
+        "$date": "2026-04-21T00:06:00.706Z"
+      }
+    }
+  },
+  {
+    "_id": 20,
+    "user_id": 7,
+    "order_status": "delivered",
+    "created_at": {
+      "$date": "2026-04-19T12:04:00.706Z"
+    },
+    "shipping_address": {
+      "address": "03697 Daniel Parks Apt. 893",
+      "city": "Lagos",
+      "country": "Nigeria"
+    },
+    "total_amount": 178.48,
+    "items": [
+      {
+        "product_id": 36,
+        "product_name": "Bold Planter",
+        "quantity": 1,
+        "unit_price": 102.28,
+        "subtotal": 102.28
+      },
+      {
+        "product_id": 50,
+        "product_name": "Everyday Power Bank",
+        "quantity": 3,
+        "unit_price": 25.4,
+        "subtotal": 76.2
+      }
+    ],
+    "payment": {
+      "payment_method": "paypal",
+      "payment_status": "paid",
+      "transaction_reference": "TXN-0020-9041",
+      "amount": 178.48,
+      "paid_at": {
+        "$date": "2026-04-20T17:04:00.706Z"
+      }
+    }
+  }
+]
+
+3. Top viewed products by category
+[{'_id': 24,
+  'category_name': 'Art & Collectibles',
+  'name': 'Handmade Art Print',
+  'price': 100.52,
+  'view_count': 8},
+ {'_id': 48,
+  'category_name': 'Art & Collectibles',
+  'name': 'Modern Vintage Postcard',
+  'price': 43.07,
+  'view_count': 6},
+ {'_id': 8,
+  'category_name': 'Art & Collectibles',
+  'name': 'Modern Beaded Bracelet',
+  'price': 196.94,
+  'view_count': 5},
+ {'_id': 32,
+  'category_name': 'Art & Collectibles',
+  'name': 'Premium Vintage Postcard',
+  'price': 36.4,
+  'view_count': 4},
+ {'_id': 40,
+  'category_name': 'Art & Collectibles',
+  'name': 'Classic Art Print',
+  'price': 161.13,
+  'view_count': 3}]
